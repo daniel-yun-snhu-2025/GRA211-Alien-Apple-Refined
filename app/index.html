@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071a26">
+  <meta name="description" content="Alien and Apple: an interactive 2D HTML5 Canvas animation by Daniel Yun, originally made in Adobe Animate for GRA 211 and refined for GAM 495.">
+  <title>Alien &amp; Apple | Interactive 2D Animation by Daniel Yun</title>
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="compat.js"></script>
+  <script src="vendor/createjs.min.js"></script>
+  <script src="ani_ac3.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#experience">Skip to the interactive animation</a>
+  <header class="site-header">
+    <a class="wordmark" href="#top" aria-label="Alien and Apple, top of page"><span>Alien</span><i aria-hidden="true">/</i><span>Apple</span></a>
+    <div class="header-meta"><span>Interactive 2D animation</span><span>HTML5 Canvas · 1280 × 720 · 24 fps</span></div>
+    <button id="creditsToggle" class="text-button" type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="creditsPanel">About &amp; credits</button>
+  </header>
+
+  <main id="top">
+    <section class="intro" aria-labelledby="pageTitle">
+      <div class="intro-copy">
+        <p class="kicker">A saucer lands. Three apples. Three endings.</p>
+        <h1 id="pageTitle">An alien meets an apple.</h1>
+        <p class="deck">A hand-animated HTML5 Canvas story: a flying saucer crosses space, lands in a city, and the apple you choose decides how the visit ends.</p>
+      </div>
+      <aside class="brief" aria-label="Project brief">
+        <dl>
+          <div><dt>Role</dt><dd>Animation, interaction, interface</dd></div>
+          <div><dt>Tools</dt><dd>Adobe Animate, CreateJS, JavaScript</dd></div>
+          <div><dt>Course</dt><dd>GRA 211 original · GAM 495 refinement</dd></div>
+        </dl>
+      </aside>
+    </section>
+
+    <section class="how" aria-labelledby="howTitle">
+      <h2 id="howTitle" class="kicker">How to play</h2>
+      <ol>
+        <li><b>Start</b> the story and watch the saucer reach Earth.</li>
+        <li><b>Continue</b> when it lands to send the visitor toward the apples.</li>
+        <li><b>Choose</b> one of three apples. Each one plays a different ending.</li>
+        <li><b>Choose another apple</b> to compare all three endings.</li>
+      </ol>
+    </section>
+
+    <section id="experience" class="experience" aria-labelledby="experienceTitle">
+      <div class="section-heading">
+        <div><p class="kicker">Interactive animation</p><h2 id="experienceTitle">Choose what happens next.</h2></div>
+        <div class="utility-row" role="group" aria-label="Playback settings">
+          <button id="soundToggle" class="utility-button" type="button" data-on="true" aria-label="Turn sound off">Sound: on</button>
+          <button id="captionsToggle" class="utility-button" type="button" data-on="true" aria-label="Turn captions off">Captions: on</button>
+        </div>
+      </div>
+
+      <div class="stage-shell" data-state="loading">
+        <div id="animation_container" class="canvas-frame" tabindex="-1">
+          <canvas id="canvas" width="1280" height="720" role="img" aria-label="Animated story of an alien visitor and three apples. Use the controls beside the animation, or click the apples directly."></canvas>
+          <div id="dom_overlay_container" aria-hidden="true"></div>
+          <div id="appleFocus" class="apple-focus" aria-hidden="true"></div>
+          <div id="startOverlay" class="start-overlay">
+            <p class="overlay-title">Ready for the visit?</p>
+            <button id="startButton" class="primary-button" type="button" disabled>Loading…</button>
+            <span>Sound plays after you start · Press Enter</span>
+          </div>
+          <div id="transitionCurtain" class="transition-curtain" aria-hidden="true"></div>
+        </div>
+
+        <div class="interaction-panel">
+          <div class="progress"><span id="progressText">Loading</span><div class="progress-track" aria-hidden="true"><i id="progressFill"></i></div></div>
+          <p id="caption" class="caption" role="status" aria-live="polite">Loading the animation…</p>
+          <p id="soundCaption" class="sound-caption" aria-hidden="true"></p>
+
+          <div id="continuePanel" class="continue-panel" hidden>
+            <button id="continueButton" class="primary-button" type="button">Continue <kbd>Enter</kbd></button>
+          </div>
+
+          <div id="choicePanel" class="choices" role="group" aria-label="Choose an apple" hidden>
+            <button class="choice" type="button" data-branch="1" aria-keyshortcuts="1" aria-pressed="false"><b>Right apple</b><span>On the ground, far right.</span><kbd>1</kbd></button>
+            <button class="choice" type="button" data-branch="2" aria-keyshortcuts="2" aria-pressed="false"><b>Tower apple</b><span>On top of the tall tower.</span><kbd>2</kbd></button>
+            <button class="choice" type="button" data-branch="3" aria-keyshortcuts="3" aria-pressed="false"><b>Left apple</b><span>On the ground, far left.</span><kbd>3</kbd></button>
+          </div>
+
+          <div id="endPanel" class="end-panel" hidden>
+            <p class="outcome-label">Ending</p>
+            <p id="branchOutcome" class="outcome"></p>
+            <p id="seenText" class="seen-text"></p>
+            <button id="replayButton" class="primary-button" type="button" aria-keyshortcuts="R">Choose another apple <kbd>R</kbd></button>
+          </div>
+
+          <p class="key-help">Keyboard: <kbd>Enter</kbd> start/continue · <kbd>1</kbd><kbd>2</kbd><kbd>3</kbd> choose · <kbd>R</kbd> replay · <kbd>M</kbd> sound · <kbd>C</kbd> captions</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="video-section" aria-labelledby="videoTitle">
+      <div>
+        <p class="kicker">Complete interaction</p>
+        <h2 id="videoTitle">Watch all three endings.</h2>
+        <p>A short recording of one complete session: start, landing, all three apple choices, keyboard input, captions, the sound toggle, and the mobile layout.</p>
+      </div>
+      <video id="refinementVideo" controls preload="metadata" poster="media/refinement-poster.jpg" aria-describedby="videoTitle">
+        <source src="media/yun_daniel_artifact2_screencast.mp4" type="video/mp4">
+        Your browser cannot play this video. Download it from media/yun_daniel_artifact2_screencast.mp4.
+      </video>
+    </section>
+  </main>
+
+  <footer><span>Daniel Yun · GAM 495 Capstone, Artifact Two</span><span>Original: GRA 211 · Refined: GAM 495</span></footer>
+
+  <dialog id="creditsPanel" class="credits-dialog" aria-labelledby="creditsTitle">
+    <div class="dialog-head"><h2 id="creditsTitle">About &amp; credits</h2><button id="creditsClose" type="button">Close</button></div>
+    <p>Animation, timing, and interaction by <b>Daniel Yun</b>, originally built in Adobe Animate (HTML5 Canvas) for GRA 211; interface, accessibility, and packaging refinement by Daniel Yun for GAM 495. The Animate source file is included as <code>original/ani_ac3.fla</code>.</p>
+    <h3>Software</h3>
+    <ul>
+      <li>CreateJS 1.0.0 (EaselJS, TweenJS, SoundJS, PreloadJS), MIT License, bundled locally in <code>vendor/</code>.</li>
+    </ul>
+    <h3>Third-party assets kept from the original course package</h3>
+    <ul>
+      <li>Earth bitmap image (<code>Earth.png</code>); source not recorded.</li>
+      <li>Sound effects whose file names identify Mixkit as the source: classic click, old camera shutter click, creepy demon heavy breathing.</li>
+      <li>Sound effects and music without a recorded source: creature sad crying, random beep, yummy, "No Evidence of Disease".</li>
+    </ul>
+    <p class="note">The original package did not record source URLs or licenses for these assets. They are not claimed as original work and should be replaced or re-licensed before any commercial use.</p>
+  </dialog>
+  <noscript><p class="noscript">This interactive animation needs JavaScript. A recording is available at media/yun_daniel_artifact2_screencast.mp4.</p></noscript>
+  <script src="refinement.js"></script>
+</body>
+</html>

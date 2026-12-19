@@ -1,0 +1,57 @@
+{
+ "date": "2026-11-17",
+ "server": "python -m http.server (127.0.0.1:8123)",
+ "runs": [
+  {
+   "file": "results-chrome.json",
+   "browser": "chrome 157.0.8103.78",
+   "passed": 38,
+   "failed": 0,
+   "seconds": 53.608
+  },
+  {
+   "file": "results-edge.json",
+   "browser": "edge 157.0.4341.60",
+   "passed": 38,
+   "failed": 0,
+   "seconds": 54.048
+  },
+  {
+   "file": "results-firefox.json",
+   "browser": "firefox 159.0",
+   "passed": 38,
+   "failed": 0,
+   "seconds": 79.532
+  },
+  {
+   "file": "results-webkit.json",
+   "browser": "webkit 27.2",
+   "passed": 38,
+   "failed": 0,
+   "seconds": 61.567
+  },
+  {
+   "file": "results-webkit2.json",
+   "browser": "webkit 27.2",
+   "passed": 38,
+   "failed": 0,
+   "seconds": 63.761
+  }
+ ],
+ "note": "One earlier WebKit 27.2 run (same build) timed out waiting for timeline frame 224 after the Enter start; the cause was not determined. Headless WebKit ran the timeline at about 21 fps instead of 24. Two later WebKit runs passed 38/38 (results-webkit.json, results-webkit2.json).",
+ "file_protocol_edge": {
+  "ready": true,
+  "branch1": "ok",
+  "sound_plugin": "[HTMLAudioPlugin]",
+  "test_sound": {
+   "playState": "playSucceeded",
+   "position": 347
+  },
+  "video": {
+   "rs": 4,
+   "d": 47.52,
+   "err": null
+  },
+  "console_errors": []
+ }
+}

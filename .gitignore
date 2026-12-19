@@ -1,0 +1,4 @@
+# Local working files and recordings are not part of the published artifact
+work/
+node_modules/
+*.webm

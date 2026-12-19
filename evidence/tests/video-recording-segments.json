@@ -1,0 +1,545 @@
+{
+ "desktop": {
+  "file": "work\\record-final\\desktop.webm",
+  "tFlash": 15877,
+  "log": [
+   {
+    "t": 505,
+    "frame": 0,
+    "sound": "mixkitoldcamerashutterclick1137wav",
+    "muted": false
+   },
+   {
+    "t": 582,
+    "frame": 0,
+    "region": "landing"
+   },
+   {
+    "t": 22642,
+    "frame": 0,
+    "sound": "noevidenceofdisease144022",
+    "muted": false
+   },
+   {
+    "t": 22661,
+    "frame": 3,
+    "region": "arrival"
+   },
+   {
+    "t": 32115,
+    "frame": 219,
+    "sound": "mixkitoldcamerashutterclick1137wav",
+    "muted": false
+   },
+   {
+    "t": 32391,
+    "frame": 224,
+    "region": "landed"
+   },
+   {
+    "t": 32813,
+    "frame": 224,
+    "sound": "mixkitoldcamerashutterclick1137wav",
+    "muted": false
+   },
+   {
+    "t": 33234,
+    "frame": 224,
+    "sound": "mixkitoldcamerashutterclick1137wav",
+    "muted": false
+   },
+   {
+    "t": 33980,
+    "frame": 224,
+    "sound": "mixkitoldcamerashutterclick1137wav",
+    "muted": false
+   },
+   {
+    "t": 34245,
+    "frame": 226,
+    "sound": "randombeep76811",
+    "muted": false
+   },
+   {
+    "t": 34303,
+    "frame": 227,
+    "region": "approach"
+   },
+   {
+    "t": 34387,
+    "frame": 230,
+    "sound": "mixkitoldcamerashutterclick1137wav",
+    "muted": false
+   },
+   {
+    "t": 35060,
+    "frame": 246,
+    "sound": "mixkitoldcamerashutterclick1137wav",
+    "muted": false
+   },
+   {
+    "t": 35435,
+    "frame": 255,
+    "sound": "mixkitoldcamerashutterclick1137wav",
+    "muted": false
+   },
+   {
+    "t": 35501,
+    "frame": 256,
+    "region": "choices"
+   },
+   {
+    "t": 36136,
+    "frame": 256,
+    "sound": "mixkitoldcamerashutterclick1137wav",
+    "muted": false
+   },
+   {
+    "t": 36561,
+    "frame": 256,
+    "sound": "mixkitoldcamerashutterclick1137wav",
+    "muted": false
+   },
+   {
+    "t": 37302,
+    "frame": 256,
+    "sound": "mixkitoldcamerashutterclick1137wav",
+    "muted": false
+   },
+   {
+    "t": 37556,
+    "frame": 256,
+    "sound": "mixkitclassicclick1117wav",
+    "muted": false
+   },
+   {
+    "t": 37728,
+    "frame": 256,
+    "sound": "mixkitoldcamerashutterclick1137wav",
+    "muted": false
+   },
+   {
+    "t": 38092,
+    "frame": 260,
+    "region": "branch1"
+   },
+   {
+    "t": 38435,
+    "frame": 268,
+    "sound": "mixkitoldcamerashutterclick1137wav",
+    "muted": false
+   },
+   {
+    "t": 38602,
+    "frame": 272,
+    "sound": "yummy829391",
+    "muted": false
+   },
+   {
+    "t": 38810,
+    "frame": 277,
+    "sound": "mixkitoldcamerashutterclick1137wav",
+    "muted": false
+   },
+   {
+    "t": 39300,
+    "frame": 287,
+    "region": "end1"
+   },
+   {
+    "t": 39499,
+    "frame": 287,
+    "sound": "mixkitoldcamerashutterclick1137wav",
+    "muted": false
+   },
+   {
+    "t": 39886,
+    "frame": 287,
+    "sound": "mixkitoldcamerashutterclick1137wav",
+    "muted": false
+   },
+   {
+    "t": 40619,
+    "frame": 287,
+    "sound": "mixkitoldcamerashutterclick1137wav",
+    "muted": false
+   },
+   {
+    "t": 41005,
+    "frame": 287,
+    "sound": "mixkitoldcamerashutterclick1137wav",
+    "muted": false
+   },
+   {
+    "t": 41025,
+    "frame": 226,
+    "sound": "randombeep76811",
+    "muted": false
+   },
+   {
+    "t": 41026,
+    "frame": 226,
+    "region": "approach"
+   },
+   {
+    "t": 41678,
+    "frame": 242,
+    "sound": "mixkitoldcamerashutterclick1137wav",
+    "muted": false
+   },
+   {
+    "t": 42053,
+    "frame": 251,
+    "sound": "mixkitoldcamerashutterclick1137wav",
+    "muted": false
+   },
+   {
+    "t": 42282,
+    "frame": 256,
+    "region": "choices"
+   },
+   {
+    "t": 42747,
+    "frame": 256,
+    "sound": "mixkitoldcamerashutterclick1137wav",
+    "muted": false
+   },
+   {
+    "t": 42790,
+    "frame": 256,
+    "sound": "mixkitclassicclick1117wav",
+    "muted": false
+   },
+   {
+    "t": 43130,
+    "frame": 256,
+    "sound": "mixkitoldcamerashutterclick1137wav",
+    "muted": false
+   },
+   {
+    "t": 43314,
+    "frame": 310,
+    "region": "branch2"
+   },
+   {
+    "t": 43796,
+    "frame": 322,
+    "sound": "mixkitoldcamerashutterclick1137wav",
+    "muted": false
+   },
+   {
+    "t": 44171,
+    "frame": 331,
+    "sound": "mixkitoldcamerashutterclick1137wav",
+    "muted": false
+   },
+   {
+    "t": 44424,
+    "frame": 337,
+    "sound": "creaturesadcrying",
+    "muted": false
+   },
+   {
+    "t": 44444,
+    "frame": 337,
+    "region": "end2"
+   },
+   {
+    "t": 44852,
+    "frame": 337,
+    "sound": "mixkitoldcamerashutterclick1137wav",
+    "muted": false
+   },
+   {
+    "t": 45235,
+    "frame": 337,
+    "sound": "mixkitoldcamerashutterclick1137wav",
+    "muted": false
+   },
+   {
+    "t": 45978,
+    "frame": 337,
+    "sound": "mixkitoldcamerashutterclick1137wav",
+    "muted": false
+   },
+   {
+    "t": 46213,
+    "frame": 226,
+    "sound": "randombeep76811",
+    "muted": false
+   },
+   {
+    "t": 46245,
+    "frame": 227,
+    "region": "approach"
+   },
+   {
+    "t": 46353,
+    "frame": 230,
+    "sound": "mixkitoldcamerashutterclick1137wav",
+    "muted": false
+   },
+   {
+    "t": 47032,
+    "frame": 246,
+    "sound": "mixkitoldcamerashutterclick1137wav",
+    "muted": false
+   },
+   {
+    "t": 47407,
+    "frame": 255,
+    "sound": "mixkitoldcamerashutterclick1137wav",
+    "muted": false
+   },
+   {
+    "t": 47522,
+    "frame": 256,
+    "region": "choices"
+   },
+   {
+    "t": 48116,
+    "frame": 256,
+    "sound": "mixkitoldcamerashutterclick1137wav",
+    "muted": false
+   },
+   {
+    "t": 48203,
+    "frame": 256,
+    "sound": "mixkitclassicclick1117wav",
+    "muted": false
+   },
+   {
+    "t": 48230,
+    "frame": 345,
+    "sound": "mixkitcreepydemonheavybreathing2240wav",
+    "muted": false
+   },
+   {
+    "t": 48236,
+    "frame": 345,
+    "region": "branch3"
+   },
+   {
+    "t": 48921,
+    "frame": 362,
+    "sound": "mixkitoldcamerashutterclick1137wav",
+    "muted": false
+   },
+   {
+    "t": 49303,
+    "frame": 371,
+    "sound": "mixkitoldcamerashutterclick1137wav",
+    "muted": false
+   },
+   {
+    "t": 49608,
+    "frame": 378,
+    "region": "end3"
+   },
+   {
+    "t": 49972,
+    "frame": 378,
+    "sound": "mixkitoldcamerashutterclick1137wav",
+    "muted": false
+   },
+   {
+    "t": 50360,
+    "frame": 378,
+    "sound": "mixkitoldcamerashutterclick1137wav",
+    "muted": false
+   },
+   {
+    "t": 51107,
+    "frame": 378,
+    "sound": "mixkitoldcamerashutterclick1137wav",
+    "muted": false
+   },
+   {
+    "t": 51219,
+    "frame": 378,
+    "mute": true
+   },
+   {
+    "t": 51527,
+    "frame": 378,
+    "sound": "mixkitoldcamerashutterclick1137wav",
+    "muted": true
+   },
+   {
+    "t": 52274,
+    "frame": 378,
+    "sound": "mixkitoldcamerashutterclick1137wav",
+    "muted": true
+   },
+   {
+    "t": 52693,
+    "frame": 378,
+    "sound": "mixkitoldcamerashutterclick1137wav",
+    "muted": true
+   },
+   {
+    "t": 53442,
+    "frame": 378,
+    "sound": "mixkitoldcamerashutterclick1137wav",
+    "muted": true
+   },
+   {
+    "t": 53463,
+    "frame": 378,
+    "mute": false
+   },
+   {
+    "t": 53862,
+    "frame": 378,
+    "sound": "mixkitoldcamerashutterclick1137wav",
+    "muted": false
+   }
+  ],
+  "state": {
+   "ready": true,
+   "started": true,
+   "frame": 378,
+   "region": "end3",
+   "activeBranch": 3,
+   "busy": false,
+   "muted": false,
+   "captions": true,
+   "seen": [
+    1,
+    2,
+    3
+   ],
+   "caption": "You die. A bandaged creature rises beside the left apple.",
+   "soundCaption": "Sound on."
+  },
+  "errors": []
+ },
+ "phone": {
+  "file": "work\\record-final\\phone.webm",
+  "tFlash": 15747.10000000149,
+  "log": [
+   {
+    "t": 420,
+    "frame": 0,
+    "sound": "mixkitoldcamerashutterclick1137wav",
+    "muted": false
+   },
+   {
+    "t": 500,
+    "frame": 0,
+    "region": "landing"
+   },
+   {
+    "t": 17636,
+    "frame": 0,
+    "sound": "noevidenceofdisease144022",
+    "muted": false
+   },
+   {
+    "t": 17646,
+    "frame": 226,
+    "sound": "randombeep76811",
+    "muted": false
+   },
+   {
+    "t": 17656,
+    "frame": 226,
+    "region": "approach"
+   },
+   {
+    "t": 17664,
+    "frame": 227,
+    "sound": "mixkitoldcamerashutterclick1137wav",
+    "muted": false
+   },
+   {
+    "t": 18346,
+    "frame": 243,
+    "sound": "mixkitoldcamerashutterclick1137wav",
+    "muted": false
+   },
+   {
+    "t": 18721,
+    "frame": 252,
+    "sound": "mixkitoldcamerashutterclick1137wav",
+    "muted": false
+   },
+   {
+    "t": 18916,
+    "frame": 256,
+    "region": "choices"
+   },
+   {
+    "t": 19402,
+    "frame": 256,
+    "sound": "mixkitoldcamerashutterclick1137wav",
+    "muted": false
+   },
+   {
+    "t": 19825,
+    "frame": 256,
+    "sound": "mixkitoldcamerashutterclick1137wav",
+    "muted": false
+   },
+   {
+    "t": 20177,
+    "frame": 256,
+    "sound": "mixkitclassicclick1117wav",
+    "muted": false
+   },
+   {
+    "t": 20527,
+    "frame": 256,
+    "sound": "mixkitoldcamerashutterclick1137wav",
+    "muted": false
+   },
+   {
+    "t": 20671,
+    "frame": 345,
+    "sound": "mixkitcreepydemonheavybreathing2240wav",
+    "muted": false
+   },
+   {
+    "t": 20721,
+    "frame": 346,
+    "region": "branch3"
+   },
+   {
+    "t": 21363,
+    "frame": 362,
+    "sound": "mixkitoldcamerashutterclick1137wav",
+    "muted": false
+   },
+   {
+    "t": 21742,
+    "frame": 371,
+    "sound": "mixkitoldcamerashutterclick1137wav",
+    "muted": false
+   },
+   {
+    "t": 22046,
+    "frame": 378,
+    "region": "end3"
+   },
+   {
+    "t": 22415,
+    "frame": 378,
+    "sound": "mixkitoldcamerashutterclick1137wav",
+    "muted": false
+   },
+   {
+    "t": 22810,
+    "frame": 378,
+    "sound": "mixkitoldcamerashutterclick1137wav",
+    "muted": false
+   },
+   {
+    "t": 23557,
+    "frame": 378,
+    "sound": "mixkitoldcamerashutterclick1137wav",
+    "muted": false
+   }
+  ],
+  "errors": []
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "res": {
+  "ready": true,
+  "branch": "ok",
+  "state": {
+   "ready": true,
+   "started": true,
+   "frame": 287,
+   "region": "branch1",
+   "activeBranch": 1,
+   "busy": false,
+   "muted": false,
+   "captions": true,
+   "seen": [],
+   "caption": "The visitor walks to the apple on the right.",
+   "soundCaption": "[Soft clicking]"
+  },
+  "plugin": "[HTMLAudioPlugin]",
+  "sounds": 12,
+  "playState": {
+   "playState": "playSucceeded",
+   "position": 347
+  },
+  "video": {
+   "rs": 4,
+   "d": 47.52,
+   "err": null
+  }
+ },
+ "errs": [
+  "failed file:///app/media/yun_daniel_artifact2_screencast.mp4 net::ERR_ABORTED",
+  "failed file:///app/assets/sounds/mixkitclassicclick1117wav.mp3 net::ERR_ABORTED",
+  "failed file:///app/assets/sounds/mixkitcreepydemonheavybreathing2240wav.mp3 net::ERR_ABORTED",
+  "failed file:///app/assets/sounds/mixkitoldcamerashutterclick1137wav.mp3 net::ERR_ABORTED",
+  "failed file:///app/assets/sounds/noevidenceofdisease144022.mp3 net::ERR_ABORTED",
+  "failed file:///app/assets/sounds/randombeep76811.mp3 net::ERR_ABORTED",
+  "failed file:///app/assets/sounds/yummy829391.mp3 net::ERR_ABORTED"
+ ]
+}

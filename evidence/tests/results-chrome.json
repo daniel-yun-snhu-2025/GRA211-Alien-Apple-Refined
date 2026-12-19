@@ -1,0 +1,356 @@
+{
+ "base": "http://127.0.0.1:8123/",
+ "seconds": 53.608,
+ "passed": 38,
+ "failed": 0,
+ "results": [
+  {
+   "name": "browser chrome 157.0.8103.78",
+   "ok": true
+  },
+  {
+   "name": "start button enabled after load",
+   "ok": true
+  },
+  {
+   "name": "Enter starts story",
+   "ok": true
+  },
+  {
+   "name": "audio ready after keyboard start (Web Audio running or HTML audio fallback)",
+   "ok": true,
+   "detail": {
+    "plugin": "[WebAudioPlugin]",
+    "context": "running"
+   }
+  },
+  {
+   "name": "pauses at landing frame 224 with continue panel",
+   "ok": true,
+   "detail": {
+    "ready": true,
+    "started": true,
+    "frame": 224,
+    "region": "landed",
+    "activeBranch": 0,
+    "busy": false,
+    "muted": false,
+    "captions": true,
+    "seen": [],
+    "caption": "The saucer has landed in the city. Continue to send the visitor toward the apples.",
+    "soundCaption": "[Soft clicking]"
+   }
+  },
+  {
+   "name": "continue button receives focus",
+   "ok": true
+  },
+  {
+   "name": "choices shown at frame 256",
+   "ok": true,
+   "detail": {
+    "ready": true,
+    "started": true,
+    "frame": 256,
+    "region": "choices",
+    "activeBranch": 0,
+    "busy": false,
+    "muted": false,
+    "captions": true,
+    "seen": [],
+    "caption": "Three apples wait. Which one should the visitor choose?",
+    "soundCaption": "[Electronic beeping]"
+   }
+  },
+  {
+   "name": "hover marks tower apple on canvas",
+   "ok": true
+  },
+  {
+   "name": "selected/disabled states after choosing 1",
+   "ok": true
+  },
+  {
+   "name": "branch 1 reaches end frame 287",
+   "ok": true,
+   "detail": {
+    "ready": true,
+    "started": true,
+    "frame": 287,
+    "region": "end1",
+    "activeBranch": 1,
+    "busy": false,
+    "muted": false,
+    "captions": true,
+    "seen": [
+     1
+    ],
+    "caption": "Delicious! The visitor eats the apple.",
+    "soundCaption": "[Soft clicking]"
+   }
+  },
+  {
+   "name": "replay button focused at ending",
+   "ok": true
+  },
+  {
+   "name": "R returns to choices",
+   "ok": true
+  },
+  {
+   "name": "seen marker on branch 1",
+   "ok": true
+  },
+  {
+   "name": "branch 2 reaches end frame 337",
+   "ok": true,
+   "detail": {
+    "ready": true,
+    "started": true,
+    "frame": 337,
+    "region": "end2",
+    "activeBranch": 2,
+    "busy": false,
+    "muted": false,
+    "captions": true,
+    "seen": [
+     1,
+     2
+    ],
+    "caption": "Too late. The dragon reaches the tower first.",
+    "soundCaption": "[Creature crying]"
+   }
+  },
+  {
+   "name": "canvas click on left apple runs branch 3 and syncs panel",
+   "ok": true,
+   "detail": {
+    "ready": true,
+    "started": true,
+    "frame": 378,
+    "region": "end3",
+    "activeBranch": 3,
+    "busy": false,
+    "muted": false,
+    "captions": true,
+    "seen": [
+     1,
+     2,
+     3
+    ],
+    "caption": "You die. A bandaged creature rises beside the left apple.",
+    "soundCaption": "[Heavy, creepy breathing]"
+   }
+  },
+  {
+   "name": "all-endings message",
+   "ok": true
+  },
+  {
+   "name": "impact feedback applied at ending 3",
+   "ok": true
+  },
+  {
+   "name": "M mutes SoundJS",
+   "ok": true,
+   "detail": {
+    "ready": true,
+    "started": true,
+    "frame": 378,
+    "region": "end3",
+    "activeBranch": 3,
+    "busy": false,
+    "muted": true,
+    "captions": true,
+    "seen": [
+     1,
+     2,
+     3
+    ],
+    "caption": "You die. A bandaged creature rises beside the left apple.",
+    "soundCaption": "Sound muted. Captions stay available."
+   }
+  },
+  {
+   "name": "C turns captions off",
+   "ok": true,
+   "detail": {
+    "ready": true,
+    "started": true,
+    "frame": 378,
+    "region": "end3",
+    "activeBranch": 3,
+    "busy": false,
+    "muted": true,
+    "captions": false,
+    "seen": [
+     1,
+     2,
+     3
+    ],
+    "caption": "",
+    "soundCaption": ""
+   }
+  },
+  {
+   "name": "impact flash has cleared 1 s after the ending",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "captions and sound restored",
+   "ok": true,
+   "detail": {
+    "ready": true,
+    "started": true,
+    "frame": 378,
+    "region": "end3",
+    "activeBranch": 3,
+    "busy": false,
+    "muted": false,
+    "captions": true,
+    "seen": [
+     1,
+     2,
+     3
+    ],
+    "caption": "You die. A bandaged creature rises beside the left apple.",
+    "soundCaption": "Sound on."
+   }
+  },
+  {
+   "name": "credits dialog opens",
+   "ok": true
+  },
+  {
+   "name": "Escape closes credits and restores focus",
+   "ok": true
+  },
+  {
+   "name": "all seven manifest sounds were triggered",
+   "ok": true,
+   "detail": [
+    "creaturesadcrying",
+    "mixkitclassicclick1117wav",
+    "mixkitcreepydemonheavybreathing2240wav",
+    "mixkitoldcamerashutterclick1137wav",
+    "noevidenceofdisease144022",
+    "randombeep76811",
+    "yummy829391"
+   ]
+  },
+  {
+   "name": "desktop: no errors",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "desktop: console warnings (info)",
+   "ok": true,
+   "detail": [
+    "media preload aborted (expected): net::ERR_ABORTED"
+   ]
+  },
+  {
+   "name": "desktop: no external requests",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "embedded video loads and plays beside the animation",
+   "ok": true,
+   "detail": {
+    "readyState": 4,
+    "duration": 47.36,
+    "w": 1280,
+    "h": 720,
+    "currentTime": 0.708604,
+    "error": null
+   }
+  },
+  {
+   "name": "mobile: no horizontal overflow",
+   "ok": true,
+   "detail": 0
+  },
+  {
+   "name": "mobile: tap choice reaches ending",
+   "ok": true,
+   "detail": {
+    "ready": true,
+    "started": true,
+    "frame": 378,
+    "region": "end3",
+    "activeBranch": 3,
+    "busy": false,
+    "muted": false,
+    "captions": true,
+    "seen": [
+     3
+    ],
+    "caption": "You die. A bandaged creature rises beside the left apple.",
+    "soundCaption": "[Heavy, creepy breathing]"
+   }
+  },
+  {
+   "name": "mobile: canvas keeps 16:9",
+   "ok": true,
+   "detail": {
+    "w": 390,
+    "h": 219
+   }
+  },
+  {
+   "name": "mobile: no errors",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "mobile: console warnings (info)",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "tablet: no horizontal overflow",
+   "ok": true,
+   "detail": 0
+  },
+  {
+   "name": "tablet: tap choice reaches ending",
+   "ok": true,
+   "detail": {
+    "ready": true,
+    "started": true,
+    "frame": 378,
+    "region": "end3",
+    "activeBranch": 3,
+    "busy": false,
+    "muted": false,
+    "captions": true,
+    "seen": [
+     3
+    ],
+    "caption": "You die. A bandaged creature rises beside the left apple.",
+    "soundCaption": "[Heavy, creepy breathing]"
+   }
+  },
+  {
+   "name": "tablet: canvas keeps 16:9",
+   "ok": true,
+   "detail": {
+    "w": 752,
+    "h": 423
+   }
+  },
+  {
+   "name": "tablet: no errors",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "tablet: console warnings (info)",
+   "ok": true,
+   "detail": []
+  }
+ ]
+}
